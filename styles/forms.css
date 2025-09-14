@@ -1,0 +1,17 @@
+@import url(fields/index.css);
+
+form {
+  margin-top: 3rm;
+}
+
+fieldset {
+  border: none;
+  display: grid;
+  gap: 1.5rem;
+}
+
+legend {
+  font: 600 1rem/1.25 var(--font-family);
+  padding-top: 2rem;
+  margin-bottom: 1.5rem;
+}
